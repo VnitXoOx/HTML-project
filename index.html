@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="HTML and CSS Basics Portfolio Example by Binit Malla" />
+    <title>HTML Portfolio — Binit Bahadur Malla</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome for icons (optional but nice) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>HTML Basics Portfolio BY Binit Bahadur Malla</h1>
+        <h3><b>Demonstrating my professional understanding of HTML</b></h3>
+        <h4>Sections Covered</h4>
+        <!-- Theme toggle button (added by JS) will be injected here -->
+        <div id="theme-toggle-container" style="margin-top: 12px;"></div>
+        <!-- Live clock display -->
+        <div id="live-clock" style="margin-top: 10px; font-size: 1.2rem; color: #f39c12; font-weight: 500;"></div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#headers">Headers</a></li>
+            <li><a href="#images">Images</a></li>
+            <li><a href="#css">CSS Implementation</a></li>
+            <li><a href="#js">JS Implementation</a></li>
+            <li><a href="#tables">Tables</a></li>
+            <li><a href="#iframe">Iframe Example</a></li>
+            <li><a href="#media">Media</a></li>
+            <li><a href="#youtube">YouTube Embed</a></li>
+            <li><a href="#additional">Additional Tags</a></li>
+        </ul>
+    </nav>
+
+    <!-- Headers -->
+    <section id="headers">
+        <h2>Headers</h2>
+        <p>
+            Headers (<code>h1</code> to <code>h6</code>) define the structure of
+            content. The largest heading (<code>h1</code>) is the main title, while
+            smaller ones organize subsections.
+        </p>
+        <article>
+            <h3>Subsection Example</h3>
+            <p>
+                This is an <strong>important</strong> point. Some words may use
+                <em>emphasis</em> for highlighting.
+            </p>
+        </article>
+    </section>
+
+    <!-- Images -->
+    <section id="images">
+  <h2>Images</h2>
+  <p>
+    Images improve visual engagement. Always include the
+    <code>alt</code> attribute for accessibility.
+  </p>
+
+  <!-- University of Sunderland logo -->
+  <img 
+    src="/assets/university of sunderland.png" 
+    alt="University of Sunderland Logo" 
+    width="300"
+  />
+
+  <!-- ISMT College logo -->
+  <img 
+    src="/assets/ismt.jpg" 
+    alt="ISMT College Logo" 
+    width="300"
+  />
+</section>
+
+
+    <!-- Audio -->
+    <section id="media">
+        <h3>Audio Example in HTML</h3>
+        <audio controls>
+            <source
+                src="https://samplelib.com/lib/preview/mp3/sample-3s.mp3"
+                type="audio/mpeg"
+            />
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <!-- CSS Implementation -->
+    <section id="css">
+        <h2 style="color: rgb(139, 65, 0)">
+            CSS Implementation (Inline CSS used here)
+        </h2>
+        <p style="font-size: 16px; color: #333">
+            CSS is used to style HTML elements (colors, layouts, fonts, spacing).
+            Example: A text block could be styled with a class or ID.
+        </p>
+    </section>
+
+    <!-- Video -->
+    <section id="video">
+        <h3>Video Sample Using Embedded Link</h3>
+        <video width="480" controls>
+            <source
+                src="https://samplelib.com/lib/preview/mp4/sample-5s.mp4"
+                type="video/mp4"
+            />
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!-- JS Implementation -->
+    <section id="js">
+        <h2>JS Implementation</h2>
+        <p>
+            JavaScript adds interactivity. For example, it can show or hide
+            elements, validate forms, or react to user actions.
+        </p>
+        <p>
+            <button id="example-btn" class="btn">Click Me for a Surprise!</button>
+        </p>
+        <p id="js-message" style="font-weight: 500; color: #f39c12; min-height: 1.8rem;"></p>
+        <p>This is an example of content that could be toggled by JavaScript.</p>
+    </section>
+
+    <!-- Tables -->
+    <section id="tables">
+        <h2>Tables</h2>
+        <p>Tables organize data in rows and columns.</p>
+        <table border="1">
+            <caption>
+                Skills and Experience
+            </caption>
+            <thead>
+                <tr>
+                    <th>Skill</th>
+                    <th>Level</th>
+                    <th>Experience</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Advanced</td>
+                    <td>2 Years</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Advanced</td>
+                    <td>2 Years</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Intermediate</td>
+                    <td>1.5 Years</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- YouTube Embed -->
+    <section id="youtube">
+        <h3>YouTube Embed Link Used In HTML</h3>
+        <iframe
+            width="914"
+            height="514"
+            src="https://www.youtube.com/embed/xCrDcZDzR-k"
+            title="University of Sunderland Campus Tour"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+        >
+        </iframe>
+    </section>
+
+    <!-- Additional Tags -->
+    <section id="additional">
+        <h2>Additional HTML Tags</h2>
+        <p>Some useful tags:</p>
+        <ul>
+            <li><strong>Lists:</strong> <code>&lt;ul&gt;</code> unordered and <code>&lt;ol&gt;</code> ordered</li>
+            <li><strong>Article:</strong> <code>&lt;article&gt;</code> for independent content</li>
+            <li><strong>Aside:</strong> <code>&lt;aside&gt;</code> for notes</li>
+            <li><strong>Strong:</strong> highlights important text</li>
+            <li><strong>Emphasis:</strong> marks words for stress</li>
+            <li><strong>Horizontal Rule:</strong> <code>&lt;hr&gt;</code> separates content</li>
+            <li><strong>Span:</strong> <code>&lt;span&gt;</code> for inline grouping</li>
+            <li><strong>Div:</strong> <code>&lt;div&gt;</code> as a block container</li>
+        </ul>
+    </section>
+
+    <br /><br />
+    <button onclick="location.href = '/'" class="btn">Get Back to Home</button>
+    <br /><br />
+
+    <hr />
+    <!-- Footer -->
+    <footer>
+        <p>
+            End of Portfolio Example — Created by Binit Bahadur Malla - Student of
+            ISMT college, Nepal-Butwal | Affiliated with the University of Sunderland
+        </p>
+    </footer>
+    <hr />
+
+    <!-- ====== JAVASCRIPT (separate file) ====== -->
+    <script src="script.js"></script>
+</body>
+</html>
